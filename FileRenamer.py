@@ -173,4 +173,3 @@ class ZIP(CompressionStrategy):
         self.zip_file.close()
 
 
-FileRenamer(f"C:\\Users\cyh\PycharmProjects\MHWI_Armor_Mod_Change\芒星七实替换守护者.rar","【苍世武士】服装").start()
